@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.rfc6962_merkle_manifest.v1",
+ "generated_at": "2026-12-14T02:37:30Z",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_dir": "CAIN42_RSI_LINEAGE1_BENCH_2026-12-14",
+ "file_count": 17,
+ "merkle_root": "ad9908add7ab0b3f5c1b52ea2d41b72a0c0b72f5bc6fdf5c7d14fcd036d8adc5",
+ "key_disclosure": "Signed with an internal FIRME AI CORPORATION Ed25519 key (SIGNING_PUBLIC_KEY.pem). NOT an external CA signature and NOT a statement that the scientific claims are true.",
+ "files": [
+  {
+   "path": "BENCH_V1_MANIFEST.json",
+   "bytes": 3766,
+   "sha256": "b868a66b11898cea482deae32c1f4656396c384fd5a13edc36e7ad1ca1cd03b7"
+  },
+  {
+   "path": "G0_BASELINE_STACK.json",
+   "bytes": 1127,
+   "sha256": "c03637de06c25abb1da952e6802a9d650773a58bdd3254aa12932f9112a5b2a9"
+  },
+  {
+   "path": "MECH_TABLE_DIGEST.json",
+   "bytes": 198,
+   "sha256": "7026530c334ebc42008ef3de99b38599a6b01405dd67b0439733245f57cf1b50"
+  },
+  {
+   "path": "TEST_SEEDS_SEALED.json",
+   "bytes": 292,
+   "sha256": "debfba5e6587a4914b575d8ac9653227078edf2a8e46e7919667f038dc9201b9"
+  },
+  {
+   "path": "LINEAGE1_PREREGISTRATION.json",
+   "bytes": 6656,
+   "sha256": "5036c1bdb796c1c4b945a75fcfee3877bf7f093ad2080a0ea808fc46c9518f9b"
+  },
+  {
+   "path": "LINEAGE1_PREREGISTRATION.tsq",
+   "bytes": 69,
+   "sha256": "e287f5bbf3cdd1a9a6071eca44d99463b2d9ac4fad0bacf4f3bb5ceefff04352"
+  },
+  {
+   "path": "LINEAGE1_PREREGISTRATION.tsr",
+   "bytes": 6635,
+   "sha256": "45077c38f4c67d7d8aa00a9c82499c6fa97be327bee4d447f58bef7b61b7d549"
+  },
+  {
+   "path": "LINEAGE1_PREREGISTRATION_TSA.json",
+   "bytes": 63,
+   "sha256": "aaaa3911222d9f5b1f3c71c20080098ef1f0f418a08731e16b7a71bd22299505"
+  },
+  {
+   "path": "LINEAGE1_RESULTS.json",
+   "bytes": 48242,
+   "sha256": "da567f3bf8c279b53105b166abc1ce0bef9b27b4538ff79490b46a3855349137"
+  },
+  {
+   "path": "REPORT.md",
+   "bytes": 6262,
+   "sha256": "4cbb0207833bbc4d8b3d67b9c554e3a0f62c11cebb8186c97fecd2086ed6206f"
+  },
+  {
+   "path": "bench_core.py",
+   "bytes": 10606,
+   "sha256": "45311fb74da4895ea773ac6fbb2df09097332b836f3c032e2f2763685ba4440d"
+  },
+  {
+   "path": "bench_v1.py",
+   "bytes": 14006,
+   "sha256": "ec8db145fa125227037d62cac222bd79c70b272164fea704dc2b3859e496964d"
+  },
+  {
+   "path": "freeze_bench_v1.py",
+   "bytes": 7177,
+   "sha256": "89f0f9adb6966893b0394c9d99327546adf3d90b4563086f79bef6e1b8559b8a"
+  },
+  {
+   "path": "prereg_lineage1.py",
+   "bytes": 4210,
+   "sha256": "17cdae5857d97bda10e5d1a83797b28310efe7dca77febcef82f7b2567dd313e"
+  },
+  {
+   "path": "run_lineage1.py",
+   "bytes": 12958,
+   "sha256": "00f1d43aa13dcb5432554e3a2f7a46e96f4f3c80869ed07705ab7ae4364a5b32"
+  },
+  {
+   "path": "verify_lineage1_offline.py",
+   "bytes": 9366,
+   "sha256": "f7db732f7a77727a5857bb79a9900433dd734825025a1babec40575ef6dcfaa4"
+  },
+  {
+   "path": "VERIFY_LOG.txt",
+   "bytes": 321,
+   "sha256": "707e9e9964b45a5c98218bf7af8b7ec368fd9fb90c339404196e91895743a97e"
+  }
+ ]
+}

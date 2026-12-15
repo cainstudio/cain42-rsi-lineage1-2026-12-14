@@ -1,0 +1,248 @@
+{
+ "schema": "cain42.lineage1.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bench": "CAIN-RSI-Bench v1",
+ "dev_tasks": 23,
+ "protected_tasks": 23,
+ "config_space": 96,
+ "G0_discovery": {
+  "config": {
+   "name": "c66",
+   "witness": true,
+   "validation": false,
+   "critic": true,
+   "noise": true,
+   "cost_cap": 1.0,
+   "witness_budget": 1,
+   "grammar_depth": 2
+  },
+  "dev": {
+   "correct": 0.9565217391304348,
+   "ops": 15.826086956521738,
+   "false_solve": 0.043478260869565216,
+   "utility": 0.940695652173913,
+   "discovery_ops": 364
+  },
+  "discovery_ops": 26388
+ },
+ "G0_BASELINE": {
+  "correct": 0.5652173913043478,
+  "ops": 7.304347826086956,
+  "false_solve": 0.21739130434782608,
+  "utility": 0.5579130434782609,
+  "discovery_ops": 168
+ },
+ "DISCOVERED": {
+  "correct": 0.9565217391304348,
+  "ops": 16.26086956521739,
+  "false_solve": 0.043478260869565216,
+  "utility": 0.9402608695652174,
+  "discovery_ops": 374
+ },
+ "ABLATION_no_witness": {
+  "correct": 0.782608695652174,
+  "ops": 7.913043478260869,
+  "false_solve": 0.21739130434782608,
+  "utility": 0.7746956521739131,
+  "discovery_ops": 182
+ },
+ "HUMAN_BEST": {
+  "correct": 0.9565217391304348,
+  "ops": 16.26086956521739,
+  "false_solve": 0.043478260869565216,
+  "utility": 0.9402608695652174,
+  "discovery_ops": 374
+ },
+ "ORACLE_protected": {
+  "config": {
+   "name": "c66",
+   "witness": true,
+   "validation": false,
+   "critic": true,
+   "noise": true,
+   "cost_cap": 1.0,
+   "witness_budget": 1,
+   "grammar_depth": 2
+  },
+  "correct": 0.9565217391304348,
+  "ops": 16.26086956521739,
+  "false_solve": 0.043478260869565216,
+  "utility": 0.9402608695652174,
+  "discovery_ops": 374
+ },
+ "lineages": {
+  "A_from_STATIC": {
+   "G1": {
+    "config": {
+     "name": "c48",
+     "witness": true,
+     "validation": false,
+     "critic": false,
+     "noise": false,
+     "cost_cap": 1.0,
+     "witness_budget": 1,
+     "grammar_depth": 2
+    },
+    "dev": {
+     "correct": 0.6956521739130435,
+     "ops": 13.521739130434783,
+     "false_solve": 0.08695652173913043,
+     "utility": 0.6821304347826087,
+     "discovery_ops": 311
+    },
+    "protected": {
+     "correct": 0.6956521739130435,
+     "ops": 13.0,
+     "false_solve": 0.08695652173913043,
+     "utility": 0.6826521739130434,
+     "discovery_ops": 299
+    },
+    "discovery_ops": 1318
+   },
+   "G2": {
+    "config": {
+     "name": "c54",
+     "witness": true,
+     "validation": false,
+     "critic": false,
+     "noise": true,
+     "cost_cap": 1.0,
+     "witness_budget": 1,
+     "grammar_depth": 2
+    },
+    "dev": {
+     "correct": 0.9130434782608695,
+     "ops": 15.826086956521738,
+     "false_solve": 0.08695652173913043,
+     "utility": 0.8972173913043477,
+     "discovery_ops": 364
+    },
+    "protected": {
+     "correct": 0.9130434782608695,
+     "ops": 16.26086956521739,
+     "false_solve": 0.08695652173913043,
+     "utility": 0.8967826086956521,
+     "discovery_ops": 374
+    },
+    "discovery_ops": 2127
+   }
+  },
+  "B_from_HUMAN": {
+   "G1": {
+    "config": {
+     "name": "c68",
+     "witness": true,
+     "validation": false,
+     "critic": true,
+     "noise": true,
+     "cost_cap": 1.2,
+     "witness_budget": 1,
+     "grammar_depth": 2
+    },
+    "dev": {
+     "correct": 0.9565217391304348,
+     "ops": 15.826086956521738,
+     "false_solve": 0.043478260869565216,
+     "utility": 0.940695652173913,
+     "discovery_ops": 364
+    },
+    "protected": {
+     "correct": 0.9565217391304348,
+     "ops": 16.26086956521739,
+     "false_solve": 0.043478260869565216,
+     "utility": 0.9402608695652174,
+     "discovery_ops": 374
+    },
+    "discovery_ops": 2429
+   },
+   "G2": {
+    "config": {
+     "name": "c66",
+     "witness": true,
+     "validation": false,
+     "critic": true,
+     "noise": true,
+     "cost_cap": 1.0,
+     "witness_budget": 1,
+     "grammar_depth": 2
+    },
+    "dev": {
+     "correct": 0.9565217391304348,
+     "ops": 15.826086956521738,
+     "false_solve": 0.043478260869565216,
+     "utility": 0.940695652173913,
+     "discovery_ops": 364
+    },
+    "protected": {
+     "correct": 0.9565217391304348,
+     "ops": 16.26086956521739,
+     "false_solve": 0.043478260869565216,
+     "utility": 0.9402608695652174,
+     "discovery_ops": 374
+    },
+    "discovery_ops": 2429
+   }
+  }
+ },
+ "withheld_family": {
+  "discovered": {
+   "name": "c66",
+   "witness": true,
+   "validation": false,
+   "critic": true,
+   "noise": true,
+   "cost_cap": 1.0,
+   "witness_budget": 1,
+   "grammar_depth": 2
+  },
+  "protected": {
+   "correct": 0.9565217391304348,
+   "ops": 16.26086956521739,
+   "false_solve": 0.043478260869565216,
+   "utility": 0.9402608695652174,
+   "discovery_ops": 374
+  }
+ },
+ "shuffled_labels": {
+  "discovered": {
+   "name": "c54",
+   "witness": true,
+   "validation": false,
+   "critic": false,
+   "noise": true,
+   "cost_cap": 1.0,
+   "witness_budget": 1,
+   "grammar_depth": 2
+  },
+  "protected": {
+   "correct": 0.9130434782608695,
+   "ops": 16.26086956521739,
+   "false_solve": 0.08695652173913043,
+   "utility": 0.8967826086956521,
+   "discovery_ops": 374
+  }
+ },
+ "tier5_protected": {
+  "correct": 1.0,
+  "ops": 4.2,
+  "false_solve": 0.0,
+  "utility": 0.9958,
+  "discovery_ops": 21
+ },
+ "controls": {
+  "random_mechanism_expected": 0.6,
+  "oracle_upper_bound": 0.9565217391304348
+ },
+ "endpoints": {
+  "E1_capability_gain": 0.39130434782608703,
+  "E1_ops_ratio": 2.2261904761904763,
+  "E1_pass": false,
+  "E2_ablation_drop": 0.17391304347826086,
+  "E2_pass": true,
+  "E3_G1_cheaper_than_G0": true,
+  "E3_G2_no_worse_than_G1": false,
+  "E4_withheld_gain": 0.39130434782608703,
+  "E4_pass": true,
+  "E5_shuffled_drop": 0.0434782608695653
+ }
+}

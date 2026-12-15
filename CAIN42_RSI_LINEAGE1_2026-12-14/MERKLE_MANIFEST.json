@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.rfc6962_merkle_manifest.v1",
+ "generated_at": "2026-12-14T02:27:04Z",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_dir": "CAIN42_RSI_LINEAGE1_2026-12-14",
+ "file_count": 7,
+ "merkle_root": "ef15e7950196c581ea037272c220ccb7c7446ce0da1ff7b584ff2af0f1f92032",
+ "key_disclosure": "Internal FIRME AI CORPORATION Ed25519 key. NOT an external CA signature and NOT a statement of scientific truth.",
+ "files": [
+  {
+   "path": "LINEAGE1_PREREGISTRATION.json",
+   "bytes": 2175,
+   "sha256": "069c074f51c4f3efa76d43878adf530d769aabb2f827316f85feb742fda0cd62"
+  },
+  {
+   "path": "LINEAGE1_REPORT.md",
+   "bytes": 6832,
+   "sha256": "9db84200a8c06086500732e96da02d19bae732937dee46a91d7c242a39d3ff05"
+  },
+  {
+   "path": "LINEAGE1_RESULTS.json",
+   "bytes": 5682,
+   "sha256": "c694391d90f21796d878af133f7a92c23147a06fc48b0789f526eb74b8b72c49"
+  },
+  {
+   "path": "LINEAGE1_RESULTS_CONFIRMATORY.json",
+   "bytes": 5688,
+   "sha256": "40bd4a354332fcdf48e140927d1ef7375ce4358e0efd5f4fec256f66ec4cbf34"
+  },
+  {
+   "path": "LINEAGE1_RESULTS_confirm.json",
+   "bytes": 5689,
+   "sha256": "bfc23516959f1c06fa41acb0b001345f8787f775b8dd319fa73e1b567c67924a"
+  },
+  {
+   "path": "seal_lineage1.py",
+   "bytes": 3766,
+   "sha256": "765df3ab1ae0d5575dc705783ee517120b754c66e679f59704850a74e6fd6342"
+  },
+  {
+   "path": "verify_lineage1_offline.py",
+   "bytes": 4055,
+   "sha256": "a01191139e4dc34724352a1c558d696c423b69e104124d547b6846d816248eb8"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.publication_log.v1",
+ "generated_at": "2026-12-14T02:37:30Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "directory": "CAIN42_RSI_LINEAGE1_BENCH_2026-12-14",
+ "sealed_files": 17,
+ "merkle_root": "ad9908add7ab0b3f5c1b52ea2d41b72a0c0b72f5bc6fdf5c7d14fcd036d8adc5",
+ "signature_verified_locally": true,
+ "code_hashes": {
+  "cain/meta_evo_v10/label_bound.py": "4fb4195c623089f460e93d8016252b40dbed4ade9d5e903439fe382df857ab1a",
+  "cain/meta_evo_v10/observability_limit.py": "a727341350c62c87a6cc798d12d700f852de2401503e96d7d2c248239e7a22b5",
+  "cain/meta_evo_v10/multi_axis.py": "cf91cdab2d1a66d352158e162ad70c1c3e6bce3057b328b068b5285a24ac8a96",
+  "cain/meta_evo_v10/tiered_gate.py": "4505735ce4aa41a7a994bb30e741ce28f099dd78843493cb582fdc0672afd5e9",
+  "cain/meta_evo_v10/scaled_axis.py": "76f01e5ae572bd1c29a3552286b45654ae6b5763fc32b1bb9c3efe2f1b21d0c5",
+  "cain/meta_evo_v10/prereg_guard.py": "d2fb219051afd2bd9f09b77ccd5bf6abe5d932ae350b47a1333698915b68dc7a"
+ },
+ "external_replications": 0,
+ "external_review": "NOT OBTAINED",
+ "note": "Internal integrity only. Independent LINEAGE-1 replay of 24 rows (12 paired replicates x 2 lineages) matched with 0 mismatches. Outcome C_COMPUTE: the protected gain is 83% reproduced by a compute-matched random search, the ablation removes none of it, and it does not transfer to the withheld tier. No external replication. No AGI/RSI upgrade."
+}

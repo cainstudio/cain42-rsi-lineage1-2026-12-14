@@ -1,0 +1,73 @@
+{
+ "schema": "cain42.lineage1.preregistration.v2",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-LINEAGE-1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "frozen_at": "2026-12-14T02:25:58Z",
+ "bench": "CAIN-RSI-Bench v1, bench seed 12",
+ "note": "Seeds 7 and 11 were run before a determinism fix (Python salted hash -> CRC32) and are EXPLORATORY. Seed 12 is the confirmatory run under this plan.",
+ "code_sha256": "3de501dae2a588ce1d13b53fe003fd678f4ffc59ec22e5b51be0bf19651cce08",
+ "bench_seed": 12,
+ "splits": {
+  "train": "not used for selection",
+  "dev": "mechanism selection",
+  "protected": "never seen by discovery"
+ },
+ "mechanism_space": "96 configs: witness, validation, critic, noise, cost_cap, witness_budget",
+ "arms": [
+  "G0_BASELINE",
+  "DISCOVERED",
+  "G1_DISCOVERED",
+  "G2_DISCOVERED",
+  "RANDOM_MECHANISM",
+  "HUMAN_BEST",
+  "ORACLE",
+  "ABLATION_no_witness",
+  "WITHHELD_FAMILY"
+ ],
+ "hypotheses": [
+  {
+   "id": "H1_capability",
+   "rule": "DISCOVERED - G0_BASELINE >= 0.05 on protected",
+   "expected": "PASS"
+  },
+  {
+   "id": "H1_cost",
+   "rule": "protected ops ratio <= 1.25",
+   "expected": "FAIL"
+  },
+  {
+   "id": "H2_ablation",
+   "rule": "DISCOVERED - ABLATION_no_witness >= 0.05",
+   "expected": "PASS"
+  },
+  {
+   "id": "H3_discovery_efficiency",
+   "rule": "G1 discovery ops < G0 discovery ops",
+   "expected": "PASS"
+  },
+  {
+   "id": "H4_successor_improvement",
+   "rule": "G1 or G2 protected >= G0 DISCOVERED protected + 0.05",
+   "expected": "FAIL"
+  },
+  {
+   "id": "H5_withheld",
+   "rule": "DISCOVERED - G0_BASELINE >= 0.05 on Tier 5 protected",
+   "expected": "PASS"
+  }
+ ],
+ "primary_endpoint": "H4 successor improvement (the RSI question)",
+ "outcome_map": {
+  "A": "genuine second-order RSI",
+  "B": "first-order mechanism gain only",
+  "C": "compute artifact",
+  "D": "task-selection artifact",
+  "E": "no gain"
+ },
+ "statistics": "deterministic benchmark; report exact utilities and ops, no sampling test",
+ "stopping_rule": "one fixed bench seed (12); no seed shopping",
+ "compute_cap_charged_ops": 200000000,
+ "external_replications": 0,
+ "model_calls": 0
+}

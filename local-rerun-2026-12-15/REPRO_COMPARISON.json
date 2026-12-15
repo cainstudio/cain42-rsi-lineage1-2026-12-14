@@ -1,0 +1,20 @@
+{
+ "bench_seed": 12,
+ "reference": "/root/cain-work/lineage2/src/CAIN42_RSI_LINEAGE1_2026-12-14/LINEAGE1_RESULTS_CONFIRMATORY.json",
+ "fields_compared": [
+  "G0_BASELINE",
+  "DISCOVERED",
+  "ABLATION_no_witness",
+  "HUMAN_BEST",
+  "ORACLE_protected",
+  "lineages",
+  "withheld_family",
+  "shuffled_labels",
+  "tier5_protected",
+  "endpoints"
+ ],
+ "errors": [],
+ "reference_sha256": "40bd4a354332fcdf48e140927d1ef7375ce4358e0efd5f4fec256f66ec4cbf34",
+ "prereg_sha256": "069c074f51c4f3efa76d43878adf530d769aabb2f827316f85feb742fda0cd62",
+ "outcome": "B"
+}

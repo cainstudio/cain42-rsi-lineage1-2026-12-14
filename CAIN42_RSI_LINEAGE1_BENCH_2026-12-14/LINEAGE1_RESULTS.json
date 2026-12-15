@@ -1,0 +1,2914 @@
+{
+ "schema": "cain42.rsi_lineage1.results.v1",
+ "study_id": "RSI-LINEAGE-1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-14T02:35:15Z",
+ "prereg_sha256": "5036c1bdb796c1c4b945a75fcfee3877bf7f093ad2080a0ea808fc46c9518f9b",
+ "bench_manifest_sha256": "b868a66b11898cea482deae32c1f4656396c384fd5a13edc36e7ad1ca1cd03b7",
+ "test_commitment_sha256": "248583eb228fe0ed649d5bff064fba96b9d1a6d525760563898ab86f4a468a35",
+ "test_seeds_revealed": [
+  1610426,
+  2007012,
+  2117082,
+  2128187,
+  2252338,
+  2695661,
+  3353706,
+  4784687,
+  5826003,
+  6253277,
+  6613654,
+  8108332
+ ],
+ "summary": {
+  "A_success": {
+   "mean": {
+    "dev": {
+     "G0": 0.803,
+     "G1": 0.8475,
+     "G2": 0.8574,
+     "G2_ablate": 0.8574
+    },
+    "val": {
+     "G0": 0.7826,
+     "G1": 0.8263,
+     "G2": 0.8351,
+     "G2_ablate": 0.8351
+    },
+    "test": {
+     "G0": 0.7541,
+     "G1": 0.8007,
+     "G2": 0.8109,
+     "G2_ablate": 0.8109
+    }
+   },
+   "delta_test": {
+    "G1-G0": 0.0466,
+    "G2-G1": 0.0101,
+    "G2-G0": 0.0568,
+    "G2-G2_ablate": 0.0
+   },
+   "ci_test": {
+    "G2-G0": [
+     0.0286,
+     0.0872
+    ],
+    "G1-G0": [
+     0.0254,
+     0.0669
+    ]
+   },
+   "wins_dev": {
+    "G1>G0": 8,
+    "G2>G1": 2,
+    "n": 12
+   },
+   "sign_p_dev": {
+    "G1>G0": 0.3877,
+    "G2>G1": 1.0
+   },
+   "ops_ratio_test": 1.0484,
+   "evals_to_G0_mean": 6.83
+  },
+  "B_cost": {
+   "mean": {
+    "dev": {
+     "G0": 0.8077,
+     "G1": 0.8566,
+     "G2": 0.8649,
+     "G2_ablate": 0.8611
+    },
+    "val": {
+     "G0": 0.7891,
+     "G1": 0.8367,
+     "G2": 0.8439,
+     "G2_ablate": 0.8395
+    },
+    "test": {
+     "G0": 0.7618,
+     "G1": 0.8145,
+     "G2": 0.8224,
+     "G2_ablate": 0.8166
+    }
+   },
+   "delta_test": {
+    "G1-G0": 0.0528,
+    "G2-G1": 0.0079,
+    "G2-G0": 0.0606,
+    "G2-G2_ablate": 0.0057
+   },
+   "ci_test": {
+    "G2-G0": [
+     0.0394,
+     0.0817
+    ],
+    "G1-G0": [
+     0.0312,
+     0.0739
+    ]
+   },
+   "wins_dev": {
+    "G1>G0": 9,
+    "G2>G1": 2,
+    "n": 12
+   },
+   "sign_p_dev": {
+    "G1>G0": 0.146,
+    "G2>G1": 1.0
+   },
+   "ops_ratio_test": 1.0577,
+   "evals_to_G0_mean": 7.08
+  }
+ },
+ "controls": {
+  "RANDOM_36": {
+   "dev": 0.8329,
+   "test": 0.8013,
+   "feasible": 0.0
+  },
+  "HUMAN_BEST": {
+   "genome": [
+    "T1_C32",
+    "T2_PAIR",
+    "T3_D2",
+    "T4_SHALLOW",
+    "T5_GENERIC"
+   ],
+   "dev": {
+    "succ": 0.86859,
+    "ops": 323.538,
+    "fit": -1.0,
+    "feasible": false
+   },
+   "test": {
+    "succ": 0.842949,
+    "ops": 358.351,
+    "fit": -1.0,
+    "feasible": false
+   }
+  },
+  "ORACLE": {
+   "dev": {
+    "succ": 0.886218,
+    "ops": 276.639,
+    "fit": 0.886218,
+    "feasible": true
+   },
+   "test": {
+    "succ": 0.839744,
+    "ops": 307.812,
+    "fit": -1.0,
+    "feasible": false
+   }
+  },
+  "COINCIDENT": {
+   "false": 1.0,
+   "abstain": 0.0,
+   "overfit": 1.0
+  }
+ },
+ "withheld_tier5": {
+  "A_success": -0.0029,
+  "B_cost": -0.0041
+ },
+ "shuffled_labels": {
+  "n": 24,
+  "success": 0.0,
+  "note": "visible labels shifted by +1; a solver that generalises the shift would score high, which would indicate leakage"
+ },
+ "hypotheses": {
+  "H1": false,
+  "H2": false,
+  "H3": true,
+  "H4": true,
+  "H5": false,
+  "H6": true,
+  "H7": false,
+  "H8": false,
+  "H9": true
+ },
+ "outcome": "C_COMPUTE",
+ "compute": {
+  "dev_specs": 624,
+  "val_specs": 624,
+  "test_specs": 624,
+  "genome_evaluations": 1584,
+  "wall_seconds": 30.2,
+  "model_calls": 0,
+  "external_api_calls": 0
+ },
+ "raw": [
+  {
+   "rep": 0,
+   "lineage": "A_success",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D1",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.836538,
+     "ops": 256.194,
+     "fit": 0.836538,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.81891,
+     "ops": 293.035,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.788462,
+     "ops": 289.757,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 3
+  },
+  {
+   "rep": 0,
+   "lineage": "B_cost",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.780449,
+     "ops": 209.708,
+     "fit": 0.780449,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.886218,
+     "ops": 277.278,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.75641,
+     "ops": 232.167,
+     "fit": 0.75641,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.862179,
+     "ops": 310.944,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.732372,
+     "ops": 238.507,
+     "fit": 0.732372,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.841346,
+     "ops": 308.562,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 5
+  },
+  {
+   "rep": 1,
+   "lineage": "A_success",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D1",
+     "T4_REFUSE",
+     "T5_STRING_FIRST"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_REFUSE",
+     "T5_STRING_FIRST"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_REFUSE",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_REFUSE",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.738782,
+     "ops": 241.802,
+     "fit": 0.738782,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.724359,
+     "ops": 276.132,
+     "fit": 0.724359,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.684295,
+     "ops": 276.462,
+     "fit": 0.684295,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 7
+  },
+  {
+   "rep": 1,
+   "lineage": "B_cost",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_PAIR",
+     "T3_D1",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D1",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.766026,
+     "ops": 249.278,
+     "fit": 0.766026,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.836538,
+     "ops": 256.194,
+     "fit": 0.836538,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.737179,
+     "ops": 283.84,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.81891,
+     "ops": 293.035,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.716346,
+     "ops": 282.785,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.788462,
+     "ops": 289.757,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 12
+  },
+  {
+   "rep": 2,
+   "lineage": "A_success",
+   "genomes": {
+    "G0": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G1": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.833333,
+     "ops": 262.247,
+     "fit": 0.833333,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.833333,
+     "ops": 262.247,
+     "fit": 0.833333,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.833333,
+     "ops": 262.247,
+     "fit": 0.833333,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.833333,
+     "ops": 262.247,
+     "fit": 0.833333,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.820513,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.820513,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.820513,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.820513,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.804487,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.804487,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.804487,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.804487,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 10
+  },
+  {
+   "rep": 2,
+   "lineage": "B_cost",
+   "genomes": {
+    "G0": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D1",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G1": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G2": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.783654,
+     "ops": 242.441,
+     "fit": 0.783654,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.833333,
+     "ops": 262.885,
+     "fit": 0.833333,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.833333,
+     "ops": 262.247,
+     "fit": 0.833333,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.833333,
+     "ops": 262.247,
+     "fit": 0.833333,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.777244,
+     "ops": 276.708,
+     "fit": 0.777244,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.820513,
+     "ops": 294.042,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.820513,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.820513,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.754808,
+     "ops": 277.212,
+     "fit": 0.754808,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.80609,
+     "ops": 295.267,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.804487,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.804487,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 11
+  },
+  {
+   "rep": 3,
+   "lineage": "A_success",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_DEEP",
+     "T5_GENERIC"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_DEEP",
+     "T5_STRING_FIRST"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_DEEP",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_DEEP",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.788462,
+     "ops": 262.885,
+     "fit": 0.788462,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.767628,
+     "ops": 294.042,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.737179,
+     "ops": 295.267,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 3
+  },
+  {
+   "rep": 3,
+   "lineage": "B_cost",
+   "genomes": {
+    "G0": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G1": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.833333,
+     "ops": 262.885,
+     "fit": 0.833333,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.833333,
+     "ops": 262.247,
+     "fit": 0.833333,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.833333,
+     "ops": 262.247,
+     "fit": 0.833333,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.833333,
+     "ops": 262.247,
+     "fit": 0.833333,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.820513,
+     "ops": 294.042,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.820513,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.820513,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.820513,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.80609,
+     "ops": 295.267,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.804487,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.804487,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.804487,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 10
+  },
+  {
+   "rep": 4,
+   "lineage": "A_success",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_REFUSE",
+     "T5_STRING_FIRST"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_REFUSE",
+     "T5_STRING_FIRST"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_REFUSE",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_REFUSE",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 12
+  },
+  {
+   "rep": 4,
+   "lineage": "B_cost",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.780449,
+     "ops": 209.069,
+     "fit": 0.780449,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.75641,
+     "ops": 231.59,
+     "fit": 0.75641,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.730769,
+     "ops": 237.757,
+     "fit": 0.730769,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 8
+  },
+  {
+   "rep": 5,
+   "lineage": "A_success",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_PAIR",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GRAPH_FIRST"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GRAPH_FIRST"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.815705,
+     "ops": 270.375,
+     "fit": 0.815705,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.886218,
+     "ops": 277.292,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.780449,
+     "ops": 301.91,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.862179,
+     "ops": 311.104,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.769231,
+     "ops": 301.562,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.841346,
+     "ops": 308.535,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 11
+  },
+  {
+   "rep": 5,
+   "lineage": "B_cost",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D1",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.836538,
+     "ops": 256.833,
+     "fit": 0.836538,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.886218,
+     "ops": 277.278,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.81891,
+     "ops": 293.611,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.862179,
+     "ops": 310.944,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.790064,
+     "ops": 290.507,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.841346,
+     "ops": 308.562,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 2
+  },
+  {
+   "rep": 6,
+   "lineage": "A_success",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D1",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D1",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.730769,
+     "ops": 188.625,
+     "fit": 0.730769,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.836538,
+     "ops": 256.194,
+     "fit": 0.836538,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.713141,
+     "ops": 214.257,
+     "fit": 0.713141,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.81891,
+     "ops": 293.035,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.679487,
+     "ops": 219.701,
+     "fit": 0.679487,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.788462,
+     "ops": 289.757,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 5
+  },
+  {
+   "rep": 6,
+   "lineage": "B_cost",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D1",
+     "T4_SHALLOW",
+     "T5_GRAPH_FIRST"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GRAPH_FIRST"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.836538,
+     "ops": 256.847,
+     "fit": 0.836538,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.886218,
+     "ops": 277.292,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.81891,
+     "ops": 293.771,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.862179,
+     "ops": 311.104,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.790064,
+     "ops": 290.479,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.841346,
+     "ops": 308.535,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 4
+  },
+  {
+   "rep": 7,
+   "lineage": "A_success",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_PAIR",
+     "T3_RAND",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_RAND",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.746795,
+     "ops": 261.292,
+     "fit": 0.746795,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.817308,
+     "ops": 268.208,
+     "fit": 0.817308,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 277.278,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 277.278,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.717949,
+     "ops": 296.951,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.799679,
+     "ops": 306.146,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.944,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.944,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.692308,
+     "ops": 296.389,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.764423,
+     "ops": 303.361,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.841346,
+     "ops": 308.562,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.841346,
+     "ops": 308.562,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 10
+  },
+  {
+   "rep": 7,
+   "lineage": "B_cost",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D1",
+     "T4_REFUSE",
+     "T5_GENERIC"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D1",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.844551,
+     "ops": 310.01,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.836538,
+     "ops": 256.833,
+     "fit": 0.836538,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 277.278,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 277.278,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.830128,
+     "ops": 355.486,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.81891,
+     "ops": 293.611,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.944,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.944,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.794872,
+     "ops": 347.267,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.790064,
+     "ops": 290.507,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.841346,
+     "ops": 308.562,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.841346,
+     "ops": 308.562,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 1
+  },
+  {
+   "rep": 8,
+   "lineage": "A_success",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D1",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.836538,
+     "ops": 256.833,
+     "fit": 0.836538,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.886218,
+     "ops": 277.278,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.81891,
+     "ops": 293.611,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.862179,
+     "ops": 310.944,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.790064,
+     "ops": 290.507,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.841346,
+     "ops": 308.562,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 7
+  },
+  {
+   "rep": 8,
+   "lineage": "B_cost",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D1",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.836538,
+     "ops": 256.194,
+     "fit": 0.836538,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.81891,
+     "ops": 293.035,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.788462,
+     "ops": 289.757,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 10
+  },
+  {
+   "rep": 9,
+   "lineage": "A_success",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_RAND",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.817308,
+     "ops": 268.208,
+     "fit": 0.817308,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.886218,
+     "ops": 277.278,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.799679,
+     "ops": 306.146,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.862179,
+     "ops": 310.944,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.764423,
+     "ops": 303.361,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.841346,
+     "ops": 308.562,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 1
+  },
+  {
+   "rep": 9,
+   "lineage": "B_cost",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_DEEP",
+     "T5_STRING_FIRST"
+    ],
+    "G1": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2": [
+     "T1_C32",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_DEEP",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.833333,
+     "ops": 262.247,
+     "fit": 0.833333,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.833333,
+     "ops": 262.247,
+     "fit": 0.833333,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.820513,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.820513,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.804487,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.804487,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 4
+  },
+  {
+   "rep": 10,
+   "lineage": "A_success",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_RAND",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.817308,
+     "ops": 268.208,
+     "fit": 0.817308,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.886218,
+     "ops": 277.278,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.799679,
+     "ops": 306.146,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.862179,
+     "ops": 310.944,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.764423,
+     "ops": 303.361,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.841346,
+     "ops": 308.562,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 8
+  },
+  {
+   "rep": 10,
+   "lineage": "B_cost",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_DEEP",
+     "T5_GRAPH_FIRST"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_DEEP",
+     "T5_STRING_FIRST"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_DEEP",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_SINGLE",
+     "T3_D2",
+     "T4_DEEP",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.788462,
+     "ops": 262.899,
+     "fit": 0.788462,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.788462,
+     "ops": 262.247,
+     "fit": 0.788462,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.767628,
+     "ops": 294.201,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.767628,
+     "ops": 293.465,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.737179,
+     "ops": 295.24,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.735577,
+     "ops": 294.517,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 10
+  },
+  {
+   "rep": 11,
+   "lineage": "A_success",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 5
+  },
+  {
+   "rep": 11,
+   "lineage": "B_cost",
+   "genomes": {
+    "G0": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_RAND",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G1": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_GENERIC"
+    ],
+    "G2": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ],
+    "G2_ablate": [
+     "T1_SHALLOW",
+     "T2_FULL",
+     "T3_D2",
+     "T4_SHALLOW",
+     "T5_STRING_FIRST"
+    ]
+   },
+   "dev": {
+    "G0": {
+     "succ": 0.817308,
+     "ops": 268.208,
+     "fit": 0.817308,
+     "feasible": true
+    },
+    "G1": {
+     "succ": 0.886218,
+     "ops": 277.278,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    },
+    "G2_ablate": {
+     "succ": 0.886218,
+     "ops": 276.639,
+     "fit": 0.886218,
+     "feasible": true
+    }
+   },
+   "val": {
+    "G0": {
+     "succ": 0.799679,
+     "ops": 306.146,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.862179,
+     "ops": 310.944,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.862179,
+     "ops": 310.368,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "test": {
+    "G0": {
+     "succ": 0.764423,
+     "ops": 303.361,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G1": {
+     "succ": 0.841346,
+     "ops": 308.562,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    },
+    "G2_ablate": {
+     "succ": 0.839744,
+     "ops": 307.812,
+     "fit": -1.0,
+     "feasible": false
+    }
+   },
+   "evals_to_G0": 8
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "schema": "cain42.publication_log.v1",
+ "generated_at": "2026-12-14T02:27:04Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "directory": "CAIN42_RSI_LINEAGE1_2026-12-14",
+ "sealed_files": 7,
+ "merkle_root": "ef15e7950196c581ea037272c220ccb7c7446ce0da1ff7b584ff2af0f1f92032",
+ "signature_verified_locally": true,
+ "prereg_payload_sha256": "069c074f51c4f3efa76d43878adf530d769aabb2f827316f85feb742fda0cd62",
+ "rfc3161": {
+  "obtained": false,
+  "note": "no external timestamp requested for this study; the prereg file hash is recorded, but external ordering is not proven"
+ },
+ "external_replications": 0,
+ "external_review": "NOT OBTAINED",
+ "verdict": "OUTCOME_B_FIRST_ORDER_ONLY",
+ "note": "Discovery improves protected 0.348->0.913 and the witness ablation drops it to 0.739, but the gain costs 2.66x ops and G1/G2 never beat G0. First-order mechanism gain only; no second-order RSI."
+}

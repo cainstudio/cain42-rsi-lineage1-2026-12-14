@@ -1,0 +1,9 @@
+{
+ "verifier": "independent LINEAGE-1 replay",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "prereg_sha256": "5036c1bdb796c1c4b945a75fcfee3877bf7f093ad2080a0ea808fc46c9518f9b",
+ "rows_replayed": 24,
+ "n_mismatches": 0,
+ "outcome": "C_COMPUTE",
+ "result": "VERIFIED"
+}

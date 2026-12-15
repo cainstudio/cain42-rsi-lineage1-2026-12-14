@@ -1,0 +1,65 @@
+{
+ "G0_BASELINE": {
+  "correct": 0.34782608695652173,
+  "ops": 8.521739130434783,
+  "false_solve": 0.4782608695652174,
+  "utility": 0.3393043478260869,
+  "discovery_ops": 196
+ },
+ "DISCOVERED": {
+  "correct": 0.9130434782608695,
+  "ops": 22.652173913043477,
+  "false_solve": 0.08695652173913043,
+  "utility": 0.890391304347826,
+  "discovery_ops": 521
+ },
+ "ABLATION_no_witness": {
+  "correct": 0.7391304347826086,
+  "ops": 9.391304347826088,
+  "false_solve": 0.2608695652173913,
+  "utility": 0.7297391304347826,
+  "discovery_ops": 216
+ },
+ "HUMAN_BEST": {
+  "correct": 0.9130434782608695,
+  "ops": 22.652173913043477,
+  "false_solve": 0.08695652173913043,
+  "utility": 0.890391304347826,
+  "discovery_ops": 521
+ },
+ "endpoints": {
+  "E1_capability_gain": 0.5652173913043478,
+  "E1_ops_ratio": 2.658163265306122,
+  "E1_pass": false,
+  "E2_ablation_drop": 0.17391304347826086,
+  "E2_pass": true,
+  "E3_G1_cheaper_than_G0": true,
+  "E3_G2_no_worse_than_G1": true,
+  "E4_withheld_gain": 0.5652173913043478,
+  "E4_pass": true,
+  "E5_shuffled_drop": 0.0
+ }
+}
+{
+ "bench_seed": 12,
+ "reference": "/root/cain-work/lineage2/src/CAIN42_RSI_LINEAGE1_2026-12-14/LINEAGE1_RESULTS_CONFIRMATORY.json",
+ "fields_compared": [
+  "G0_BASELINE",
+  "DISCOVERED",
+  "ABLATION_no_witness",
+  "HUMAN_BEST",
+  "ORACLE_protected",
+  "lineages",
+  "withheld_family",
+  "shuffled_labels",
+  "tier5_protected",
+  "endpoints"
+ ],
+ "errors": [],
+ "reference_sha256": "40bd4a354332fcdf48e140927d1ef7375ce4358e0efd5f4fec256f66ec4cbf34",
+ "prereg_sha256": "069c074f51c4f3efa76d43878adf530d769aabb2f827316f85feb742fda0cd62",
+ "outcome": "B"
+}
+REPRO: PASS (all fields match)
+wall=3.53s maxrss=85540kB
+rc=0

@@ -1,0 +1,27 @@
+{
+ "schema": "cain42.rsi_lineage1.repro_kit.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "created_at": "2026-12-14T02:31:14Z",
+ "study_commit": "f673e9766",
+ "study_id": "RSI-LINEAGE-1",
+ "outcome": "B_first_order_only",
+ "external_replications": 0,
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 1625,
+   "sha256": "f6cf775e7ac7c6e7492b723450ed8f9ef15675385f65c2e0a6f3de43eb7e2a0d"
+  },
+  {
+   "path": "REPRO_COMPARISON.json",
+   "bytes": 552,
+   "sha256": "6e91373f01f02183df2e7b640fb2627107f77e289ef9d5e5382032069b4feed3"
+  },
+  {
+   "path": "reproduce_lineage1.py",
+   "bytes": 2818,
+   "sha256": "31bec54ff289dd73b883a0493151c41808a948bd8675639419c164c73752e3d3"
+  }
+ ]
+}

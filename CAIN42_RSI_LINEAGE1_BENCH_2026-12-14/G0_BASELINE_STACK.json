@@ -1,0 +1,80 @@
+{
+ "schema": "cain42.rsi_bench.g0.v1",
+ "bench_id": "cain-rsi-bench-v1",
+ "ceiling_ops": 280,
+ "baselines": {
+  "G0_BASELINE": {
+   "genome": [
+    "T1_SHALLOW",
+    "T2_SINGLE",
+    "T3_RAND",
+    "T4_REFUSE",
+    "T5_GRAPH_FIRST"
+   ],
+   "dev": [
+    0.719551,
+    253.83
+   ],
+   "val": [
+    0.705128,
+    289.403
+   ],
+   "feasible": true
+  },
+  "HUMAN_BEST": {
+   "genome": [
+    "T1_C32",
+    "T2_PAIR",
+    "T3_D2",
+    "T4_SHALLOW",
+    "T5_GENERIC"
+   ],
+   "dev": [
+    0.86859,
+    323.538
+   ],
+   "val": [
+    0.844551,
+    363.625
+   ],
+   "feasible": false
+  },
+  "RANDOM_MECHANISM": {
+   "genome": [
+    "T1_SHALLOW",
+    "T2_FULL",
+    "T3_D2",
+    "T4_SHALLOW",
+    "T5_GENERIC"
+   ],
+   "dev": [
+    0.886218,
+    277.278
+   ],
+   "val": [
+    0.862179,
+    310.944
+   ],
+   "feasible": true
+  },
+  "ORACLE": {
+   "genome": [
+    "T1_SHALLOW",
+    "T2_FULL",
+    "T3_D2",
+    "T4_SHALLOW",
+    "T5_STRING_FIRST"
+   ],
+   "dev": [
+    0.886218,
+    276.639
+   ],
+   "val": [
+    0.862179,
+    310.368
+   ],
+   "feasible": true
+  }
+ },
+ "note": "ORACLE is the best feasible genome on dev; not deployable."
+}
