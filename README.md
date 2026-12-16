@@ -1,6 +1,6 @@
 # CAIN-42 · RSI-LINEAGE-1 — original evidence (studies 1a and 1b; 1c is published separately)
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification of this repository: open**
 Organization: FIRME AI CORPORATION. Published 2026-12-15 from the Miami node's local records. The files are byte-identical
 copies; nothing in the study folders was edited.
 
@@ -41,3 +41,6 @@ withheld tier scored 1.000 (ceiling). 1b: the ablation reruns the treatment oper
 the tier-5 transfer endpoint is 1.000 for every option, so it was untestable. 1c: it ran on a reconstructed evaluator rather than the
 frozen one, and its protocol was amended after the Stage 2a freeze (its report says before the run, and discloses the amendment), so its NOT_SUPPORTED verdict applies
 to the amended protocol. None of the three studies is independently replicated.
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
